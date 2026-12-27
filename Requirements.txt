@@ -1,1 +1,1 @@
-plaid-python
+plaid-python==49.0.0
