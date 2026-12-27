@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+
+# Credentials
+secret.py
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
