@@ -1,8 +1,6 @@
 from fastapi import FastAPI
+from backend.routes import router
 
 app = FastAPI()
 
-
-@app.get("/")
-def root():
-    return {"message": "Personal Finance Dashboard API"}
+app.include_router(router)
